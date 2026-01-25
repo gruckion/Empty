@@ -1,0 +1,1744 @@
+DUPLICATE FRAMES REPORT
+==================================================
+
+Total frames analyzed: 1547
+Duplicate groups found: 383
+Frames in duplicate groups: 965
+Redundant frames (removable): 582
+Unique frames: 965
+
+==================================================
+DUPLICATE GROUPS (sorted by size)
+==================================================
+
+Group 1 (13 frames):
+  - frame_1532.jpg
+  - frame_1533.jpg
+  - frame_1534.jpg
+  - frame_1535.jpg
+  - frame_1536.jpg
+  - frame_1537.jpg
+  - frame_1538.jpg
+  - frame_1539.jpg
+  - frame_1540.jpg
+  - frame_1541.jpg
+  - frame_1542.jpg
+  - frame_1546.jpg
+  - frame_1547.jpg
+
+Group 2 (9 frames):
+  - frame_1433.jpg
+  - frame_1434.jpg
+  - frame_1435.jpg
+  - frame_1436.jpg
+  - frame_1437.jpg
+  - frame_1438.jpg
+  - frame_1439.jpg
+  - frame_1440.jpg
+  - frame_1441.jpg
+
+Group 3 (8 frames):
+  - frame_1522.jpg
+  - frame_1523.jpg
+  - frame_1524.jpg
+  - frame_1525.jpg
+  - frame_1526.jpg
+  - frame_1527.jpg
+  - frame_1528.jpg
+  - frame_1529.jpg
+
+Group 4 (7 frames):
+  - frame_1457.jpg
+  - frame_1458.jpg
+  - frame_1459.jpg
+  - frame_1460.jpg
+  - frame_1462.jpg
+  - frame_1463.jpg
+  - frame_1464.jpg
+
+Group 5 (5 frames):
+  - frame_0003.jpg
+  - frame_0004.jpg
+  - frame_0005.jpg
+  - frame_0006.jpg
+  - frame_0008.jpg
+
+Group 6 (5 frames):
+  - frame_0545.jpg
+  - frame_0546.jpg
+  - frame_0547.jpg
+  - frame_0548.jpg
+  - frame_0549.jpg
+
+Group 7 (5 frames):
+  - frame_1385.jpg
+  - frame_1386.jpg
+  - frame_1387.jpg
+  - frame_1388.jpg
+  - frame_1389.jpg
+
+Group 8 (5 frames):
+  - frame_1517.jpg
+  - frame_1518.jpg
+  - frame_1519.jpg
+  - frame_1520.jpg
+  - frame_1521.jpg
+
+Group 9 (4 frames):
+  - frame_0201.jpg
+  - frame_0202.jpg
+  - frame_0203.jpg
+  - frame_0204.jpg
+
+Group 10 (4 frames):
+  - frame_0227.jpg
+  - frame_0228.jpg
+  - frame_0229.jpg
+  - frame_0230.jpg
+
+Group 11 (4 frames):
+  - frame_0252.jpg
+  - frame_0253.jpg
+  - frame_0254.jpg
+  - frame_0255.jpg
+
+Group 12 (4 frames):
+  - frame_0313.jpg
+  - frame_0314.jpg
+  - frame_0315.jpg
+  - frame_0316.jpg
+
+Group 13 (4 frames):
+  - frame_0845.jpg
+  - frame_0846.jpg
+  - frame_0848.jpg
+  - frame_0849.jpg
+
+Group 14 (4 frames):
+  - frame_0907.jpg
+  - frame_0908.jpg
+  - frame_0909.jpg
+  - frame_0910.jpg
+
+Group 15 (4 frames):
+  - frame_1147.jpg
+  - frame_1148.jpg
+  - frame_1149.jpg
+  - frame_1150.jpg
+
+Group 16 (4 frames):
+  - frame_1417.jpg
+  - frame_1418.jpg
+  - frame_1419.jpg
+  - frame_1420.jpg
+
+Group 17 (4 frames):
+  - frame_1447.jpg
+  - frame_1448.jpg
+  - frame_1449.jpg
+  - frame_1450.jpg
+
+Group 18 (3 frames):
+  - frame_0001.jpg
+  - frame_0002.jpg
+  - frame_0007.jpg
+
+Group 19 (3 frames):
+  - frame_0187.jpg
+  - frame_0188.jpg
+  - frame_0195.jpg
+
+Group 20 (3 frames):
+  - frame_0206.jpg
+  - frame_0207.jpg
+  - frame_0209.jpg
+
+Group 21 (3 frames):
+  - frame_0245.jpg
+  - frame_0246.jpg
+  - frame_0247.jpg
+
+Group 22 (3 frames):
+  - frame_0283.jpg
+  - frame_0284.jpg
+  - frame_0285.jpg
+
+Group 23 (3 frames):
+  - frame_0301.jpg
+  - frame_0302.jpg
+  - frame_0303.jpg
+
+Group 24 (3 frames):
+  - frame_0325.jpg
+  - frame_0326.jpg
+  - frame_0327.jpg
+
+Group 25 (3 frames):
+  - frame_0337.jpg
+  - frame_0338.jpg
+  - frame_0339.jpg
+
+Group 26 (3 frames):
+  - frame_0343.jpg
+  - frame_0344.jpg
+  - frame_0345.jpg
+
+Group 27 (3 frames):
+  - frame_0355.jpg
+  - frame_0356.jpg
+  - frame_0357.jpg
+
+Group 28 (3 frames):
+  - frame_0361.jpg
+  - frame_0362.jpg
+  - frame_0363.jpg
+
+Group 29 (3 frames):
+  - frame_0379.jpg
+  - frame_0380.jpg
+  - frame_0381.jpg
+
+Group 30 (3 frames):
+  - frame_0397.jpg
+  - frame_0398.jpg
+  - frame_0399.jpg
+
+Group 31 (3 frames):
+  - frame_0415.jpg
+  - frame_0416.jpg
+  - frame_0417.jpg
+
+Group 32 (3 frames):
+  - frame_0421.jpg
+  - frame_0422.jpg
+  - frame_0423.jpg
+
+Group 33 (3 frames):
+  - frame_0427.jpg
+  - frame_0428.jpg
+  - frame_0429.jpg
+
+Group 34 (3 frames):
+  - frame_0439.jpg
+  - frame_0440.jpg
+  - frame_0441.jpg
+
+Group 35 (3 frames):
+  - frame_0445.jpg
+  - frame_0446.jpg
+  - frame_0447.jpg
+
+Group 36 (3 frames):
+  - frame_0457.jpg
+  - frame_0458.jpg
+  - frame_0459.jpg
+
+Group 37 (3 frames):
+  - frame_0463.jpg
+  - frame_0464.jpg
+  - frame_0465.jpg
+
+Group 38 (3 frames):
+  - frame_0469.jpg
+  - frame_0470.jpg
+  - frame_0471.jpg
+
+Group 39 (3 frames):
+  - frame_0475.jpg
+  - frame_0476.jpg
+  - frame_0477.jpg
+
+Group 40 (3 frames):
+  - frame_0493.jpg
+  - frame_0494.jpg
+  - frame_0495.jpg
+
+Group 41 (3 frames):
+  - frame_0499.jpg
+  - frame_0500.jpg
+  - frame_0501.jpg
+
+Group 42 (3 frames):
+  - frame_0505.jpg
+  - frame_0506.jpg
+  - frame_0507.jpg
+
+Group 43 (3 frames):
+  - frame_0517.jpg
+  - frame_0518.jpg
+  - frame_0519.jpg
+
+Group 44 (3 frames):
+  - frame_0523.jpg
+  - frame_0524.jpg
+  - frame_0525.jpg
+
+Group 45 (3 frames):
+  - frame_0529.jpg
+  - frame_0530.jpg
+  - frame_0531.jpg
+
+Group 46 (3 frames):
+  - frame_0535.jpg
+  - frame_0536.jpg
+  - frame_0537.jpg
+
+Group 47 (3 frames):
+  - frame_0541.jpg
+  - frame_0542.jpg
+  - frame_0543.jpg
+
+Group 48 (3 frames):
+  - frame_0559.jpg
+  - frame_0560.jpg
+  - frame_0561.jpg
+
+Group 49 (3 frames):
+  - frame_0565.jpg
+  - frame_0566.jpg
+  - frame_0567.jpg
+
+Group 50 (3 frames):
+  - frame_0571.jpg
+  - frame_0572.jpg
+  - frame_0573.jpg
+
+Group 51 (3 frames):
+  - frame_0577.jpg
+  - frame_0578.jpg
+  - frame_0579.jpg
+
+Group 52 (3 frames):
+  - frame_0583.jpg
+  - frame_0584.jpg
+  - frame_0585.jpg
+
+Group 53 (3 frames):
+  - frame_0595.jpg
+  - frame_0596.jpg
+  - frame_0597.jpg
+
+Group 54 (3 frames):
+  - frame_0613.jpg
+  - frame_0614.jpg
+  - frame_0615.jpg
+
+Group 55 (3 frames):
+  - frame_0619.jpg
+  - frame_0620.jpg
+  - frame_0621.jpg
+
+Group 56 (3 frames):
+  - frame_0631.jpg
+  - frame_0632.jpg
+  - frame_0633.jpg
+
+Group 57 (3 frames):
+  - frame_0637.jpg
+  - frame_0638.jpg
+  - frame_0639.jpg
+
+Group 58 (3 frames):
+  - frame_0643.jpg
+  - frame_0644.jpg
+  - frame_0645.jpg
+
+Group 59 (3 frames):
+  - frame_0649.jpg
+  - frame_0650.jpg
+  - frame_0651.jpg
+
+Group 60 (3 frames):
+  - frame_0655.jpg
+  - frame_0656.jpg
+  - frame_0657.jpg
+
+Group 61 (3 frames):
+  - frame_0661.jpg
+  - frame_0662.jpg
+  - frame_0663.jpg
+
+Group 62 (3 frames):
+  - frame_0664.jpg
+  - frame_0665.jpg
+  - frame_0666.jpg
+
+Group 63 (3 frames):
+  - frame_0667.jpg
+  - frame_0668.jpg
+  - frame_0669.jpg
+
+Group 64 (3 frames):
+  - frame_0679.jpg
+  - frame_0680.jpg
+  - frame_0681.jpg
+
+Group 65 (3 frames):
+  - frame_0685.jpg
+  - frame_0686.jpg
+  - frame_0687.jpg
+
+Group 66 (3 frames):
+  - frame_0691.jpg
+  - frame_0692.jpg
+  - frame_0693.jpg
+
+Group 67 (3 frames):
+  - frame_0697.jpg
+  - frame_0698.jpg
+  - frame_0699.jpg
+
+Group 68 (3 frames):
+  - frame_0703.jpg
+  - frame_0704.jpg
+  - frame_0705.jpg
+
+Group 69 (3 frames):
+  - frame_0733.jpg
+  - frame_0734.jpg
+  - frame_0735.jpg
+
+Group 70 (3 frames):
+  - frame_0745.jpg
+  - frame_0746.jpg
+  - frame_0747.jpg
+
+Group 71 (3 frames):
+  - frame_0751.jpg
+  - frame_0752.jpg
+  - frame_0753.jpg
+
+Group 72 (3 frames):
+  - frame_0763.jpg
+  - frame_0764.jpg
+  - frame_0765.jpg
+
+Group 73 (3 frames):
+  - frame_0769.jpg
+  - frame_0770.jpg
+  - frame_0771.jpg
+
+Group 74 (3 frames):
+  - frame_0775.jpg
+  - frame_0776.jpg
+  - frame_0777.jpg
+
+Group 75 (3 frames):
+  - frame_0799.jpg
+  - frame_0800.jpg
+  - frame_0801.jpg
+
+Group 76 (3 frames):
+  - frame_0811.jpg
+  - frame_0812.jpg
+  - frame_0813.jpg
+
+Group 77 (3 frames):
+  - frame_0817.jpg
+  - frame_0818.jpg
+  - frame_0819.jpg
+
+Group 78 (3 frames):
+  - frame_0829.jpg
+  - frame_0830.jpg
+  - frame_0831.jpg
+
+Group 79 (3 frames):
+  - frame_0841.jpg
+  - frame_0842.jpg
+  - frame_0843.jpg
+
+Group 80 (3 frames):
+  - frame_0853.jpg
+  - frame_0854.jpg
+  - frame_0855.jpg
+
+Group 81 (3 frames):
+  - frame_0859.jpg
+  - frame_0860.jpg
+  - frame_0861.jpg
+
+Group 82 (3 frames):
+  - frame_0865.jpg
+  - frame_0866.jpg
+  - frame_0867.jpg
+
+Group 83 (3 frames):
+  - frame_0871.jpg
+  - frame_0872.jpg
+  - frame_0873.jpg
+
+Group 84 (3 frames):
+  - frame_0877.jpg
+  - frame_0878.jpg
+  - frame_0879.jpg
+
+Group 85 (3 frames):
+  - frame_0883.jpg
+  - frame_0884.jpg
+  - frame_0885.jpg
+
+Group 86 (3 frames):
+  - frame_0895.jpg
+  - frame_0896.jpg
+  - frame_0897.jpg
+
+Group 87 (3 frames):
+  - frame_0901.jpg
+  - frame_0902.jpg
+  - frame_0903.jpg
+
+Group 88 (3 frames):
+  - frame_0913.jpg
+  - frame_0914.jpg
+  - frame_0915.jpg
+
+Group 89 (3 frames):
+  - frame_0919.jpg
+  - frame_0920.jpg
+  - frame_0921.jpg
+
+Group 90 (3 frames):
+  - frame_0925.jpg
+  - frame_0926.jpg
+  - frame_0927.jpg
+
+Group 91 (3 frames):
+  - frame_0937.jpg
+  - frame_0938.jpg
+  - frame_0939.jpg
+
+Group 92 (3 frames):
+  - frame_0943.jpg
+  - frame_0944.jpg
+  - frame_0945.jpg
+
+Group 93 (3 frames):
+  - frame_0949.jpg
+  - frame_0950.jpg
+  - frame_0951.jpg
+
+Group 94 (3 frames):
+  - frame_0961.jpg
+  - frame_0962.jpg
+  - frame_0963.jpg
+
+Group 95 (3 frames):
+  - frame_0964.jpg
+  - frame_0965.jpg
+  - frame_0966.jpg
+
+Group 96 (3 frames):
+  - frame_0967.jpg
+  - frame_0968.jpg
+  - frame_0969.jpg
+
+Group 97 (3 frames):
+  - frame_0973.jpg
+  - frame_0974.jpg
+  - frame_0975.jpg
+
+Group 98 (3 frames):
+  - frame_0979.jpg
+  - frame_0980.jpg
+  - frame_0981.jpg
+
+Group 99 (3 frames):
+  - frame_0985.jpg
+  - frame_0986.jpg
+  - frame_0987.jpg
+
+Group 100 (3 frames):
+  - frame_0997.jpg
+  - frame_0998.jpg
+  - frame_0999.jpg
+
+Group 101 (3 frames):
+  - frame_1003.jpg
+  - frame_1004.jpg
+  - frame_1005.jpg
+
+Group 102 (3 frames):
+  - frame_1015.jpg
+  - frame_1016.jpg
+  - frame_1017.jpg
+
+Group 103 (3 frames):
+  - frame_1033.jpg
+  - frame_1034.jpg
+  - frame_1035.jpg
+
+Group 104 (3 frames):
+  - frame_1039.jpg
+  - frame_1040.jpg
+  - frame_1041.jpg
+
+Group 105 (3 frames):
+  - frame_1045.jpg
+  - frame_1046.jpg
+  - frame_1047.jpg
+
+Group 106 (3 frames):
+  - frame_1051.jpg
+  - frame_1052.jpg
+  - frame_1053.jpg
+
+Group 107 (3 frames):
+  - frame_1057.jpg
+  - frame_1058.jpg
+  - frame_1059.jpg
+
+Group 108 (3 frames):
+  - frame_1063.jpg
+  - frame_1064.jpg
+  - frame_1065.jpg
+
+Group 109 (3 frames):
+  - frame_1069.jpg
+  - frame_1070.jpg
+  - frame_1071.jpg
+
+Group 110 (3 frames):
+  - frame_1075.jpg
+  - frame_1076.jpg
+  - frame_1077.jpg
+
+Group 111 (3 frames):
+  - frame_1084.jpg
+  - frame_1085.jpg
+  - frame_1086.jpg
+
+Group 112 (3 frames):
+  - frame_1087.jpg
+  - frame_1088.jpg
+  - frame_1089.jpg
+
+Group 113 (3 frames):
+  - frame_1105.jpg
+  - frame_1106.jpg
+  - frame_1107.jpg
+
+Group 114 (3 frames):
+  - frame_1111.jpg
+  - frame_1112.jpg
+  - frame_1113.jpg
+
+Group 115 (3 frames):
+  - frame_1123.jpg
+  - frame_1124.jpg
+  - frame_1125.jpg
+
+Group 116 (3 frames):
+  - frame_1129.jpg
+  - frame_1130.jpg
+  - frame_1131.jpg
+
+Group 117 (3 frames):
+  - frame_1135.jpg
+  - frame_1136.jpg
+  - frame_1137.jpg
+
+Group 118 (3 frames):
+  - frame_1141.jpg
+  - frame_1142.jpg
+  - frame_1143.jpg
+
+Group 119 (3 frames):
+  - frame_1153.jpg
+  - frame_1154.jpg
+  - frame_1155.jpg
+
+Group 120 (3 frames):
+  - frame_1159.jpg
+  - frame_1160.jpg
+  - frame_1161.jpg
+
+Group 121 (3 frames):
+  - frame_1165.jpg
+  - frame_1166.jpg
+  - frame_1167.jpg
+
+Group 122 (3 frames):
+  - frame_1171.jpg
+  - frame_1172.jpg
+  - frame_1173.jpg
+
+Group 123 (3 frames):
+  - frame_1177.jpg
+  - frame_1178.jpg
+  - frame_1179.jpg
+
+Group 124 (3 frames):
+  - frame_1183.jpg
+  - frame_1184.jpg
+  - frame_1185.jpg
+
+Group 125 (3 frames):
+  - frame_1189.jpg
+  - frame_1190.jpg
+  - frame_1191.jpg
+
+Group 126 (3 frames):
+  - frame_1195.jpg
+  - frame_1196.jpg
+  - frame_1197.jpg
+
+Group 127 (3 frames):
+  - frame_1207.jpg
+  - frame_1208.jpg
+  - frame_1209.jpg
+
+Group 128 (3 frames):
+  - frame_1210.jpg
+  - frame_1211.jpg
+  - frame_1212.jpg
+
+Group 129 (3 frames):
+  - frame_1213.jpg
+  - frame_1214.jpg
+  - frame_1215.jpg
+
+Group 130 (3 frames):
+  - frame_1219.jpg
+  - frame_1220.jpg
+  - frame_1221.jpg
+
+Group 131 (3 frames):
+  - frame_1225.jpg
+  - frame_1226.jpg
+  - frame_1227.jpg
+
+Group 132 (3 frames):
+  - frame_1231.jpg
+  - frame_1232.jpg
+  - frame_1233.jpg
+
+Group 133 (3 frames):
+  - frame_1237.jpg
+  - frame_1238.jpg
+  - frame_1239.jpg
+
+Group 134 (3 frames):
+  - frame_1243.jpg
+  - frame_1244.jpg
+  - frame_1245.jpg
+
+Group 135 (3 frames):
+  - frame_1249.jpg
+  - frame_1250.jpg
+  - frame_1251.jpg
+
+Group 136 (3 frames):
+  - frame_1255.jpg
+  - frame_1256.jpg
+  - frame_1257.jpg
+
+Group 137 (3 frames):
+  - frame_1261.jpg
+  - frame_1262.jpg
+  - frame_1263.jpg
+
+Group 138 (3 frames):
+  - frame_1265.jpg
+  - frame_1266.jpg
+  - frame_1269.jpg
+
+Group 139 (3 frames):
+  - frame_1273.jpg
+  - frame_1274.jpg
+  - frame_1275.jpg
+
+Group 140 (3 frames):
+  - frame_1277.jpg
+  - frame_1280.jpg
+  - frame_1281.jpg
+
+Group 141 (3 frames):
+  - frame_1291.jpg
+  - frame_1292.jpg
+  - frame_1293.jpg
+
+Group 142 (3 frames):
+  - frame_1321.jpg
+  - frame_1322.jpg
+  - frame_1323.jpg
+
+Group 143 (3 frames):
+  - frame_1333.jpg
+  - frame_1334.jpg
+  - frame_1335.jpg
+
+Group 144 (3 frames):
+  - frame_1339.jpg
+  - frame_1340.jpg
+  - frame_1341.jpg
+
+Group 145 (3 frames):
+  - frame_1345.jpg
+  - frame_1346.jpg
+  - frame_1347.jpg
+
+Group 146 (3 frames):
+  - frame_1351.jpg
+  - frame_1352.jpg
+  - frame_1353.jpg
+
+Group 147 (3 frames):
+  - frame_1357.jpg
+  - frame_1358.jpg
+  - frame_1359.jpg
+
+Group 148 (3 frames):
+  - frame_1363.jpg
+  - frame_1364.jpg
+  - frame_1365.jpg
+
+Group 149 (3 frames):
+  - frame_1375.jpg
+  - frame_1376.jpg
+  - frame_1377.jpg
+
+Group 150 (3 frames):
+  - frame_1381.jpg
+  - frame_1382.jpg
+  - frame_1383.jpg
+
+Group 151 (3 frames):
+  - frame_1399.jpg
+  - frame_1400.jpg
+  - frame_1401.jpg
+
+Group 152 (3 frames):
+  - frame_1405.jpg
+  - frame_1406.jpg
+  - frame_1407.jpg
+
+Group 153 (3 frames):
+  - frame_1411.jpg
+  - frame_1412.jpg
+  - frame_1413.jpg
+
+Group 154 (3 frames):
+  - frame_1414.jpg
+  - frame_1415.jpg
+  - frame_1416.jpg
+
+Group 155 (3 frames):
+  - frame_1423.jpg
+  - frame_1424.jpg
+  - frame_1425.jpg
+
+Group 156 (3 frames):
+  - frame_1427.jpg
+  - frame_1428.jpg
+  - frame_1431.jpg
+
+Group 157 (3 frames):
+  - frame_1543.jpg
+  - frame_1544.jpg
+  - frame_1545.jpg
+
+Group 158 (2 frames):
+  - frame_0052.jpg
+  - frame_0053.jpg
+
+Group 159 (2 frames):
+  - frame_0056.jpg
+  - frame_0057.jpg
+
+Group 160 (2 frames):
+  - frame_0060.jpg
+  - frame_0061.jpg
+
+Group 161 (2 frames):
+  - frame_0063.jpg
+  - frame_0064.jpg
+
+Group 162 (2 frames):
+  - frame_0081.jpg
+  - frame_0083.jpg
+
+Group 163 (2 frames):
+  - frame_0084.jpg
+  - frame_0085.jpg
+
+Group 164 (2 frames):
+  - frame_0087.jpg
+  - frame_0088.jpg
+
+Group 165 (2 frames):
+  - frame_0101.jpg
+  - frame_0102.jpg
+
+Group 166 (2 frames):
+  - frame_0180.jpg
+  - frame_0181.jpg
+
+Group 167 (2 frames):
+  - frame_0185.jpg
+  - frame_0186.jpg
+
+Group 168 (2 frames):
+  - frame_0191.jpg
+  - frame_0192.jpg
+
+Group 169 (2 frames):
+  - frame_0193.jpg
+  - frame_0194.jpg
+
+Group 170 (2 frames):
+  - frame_0198.jpg
+  - frame_0199.jpg
+
+Group 171 (2 frames):
+  - frame_0218.jpg
+  - frame_0219.jpg
+
+Group 172 (2 frames):
+  - frame_0235.jpg
+  - frame_0236.jpg
+
+Group 173 (2 frames):
+  - frame_0238.jpg
+  - frame_0239.jpg
+
+Group 174 (2 frames):
+  - frame_0241.jpg
+  - frame_0242.jpg
+
+Group 175 (2 frames):
+  - frame_0249.jpg
+  - frame_0250.jpg
+
+Group 176 (2 frames):
+  - frame_0251.jpg
+  - frame_0256.jpg
+
+Group 177 (2 frames):
+  - frame_0263.jpg
+  - frame_0264.jpg
+
+Group 178 (2 frames):
+  - frame_0266.jpg
+  - frame_0267.jpg
+
+Group 179 (2 frames):
+  - frame_0275.jpg
+  - frame_0276.jpg
+
+Group 180 (2 frames):
+  - frame_0278.jpg
+  - frame_0279.jpg
+
+Group 181 (2 frames):
+  - frame_0281.jpg
+  - frame_0282.jpg
+
+Group 182 (2 frames):
+  - frame_0287.jpg
+  - frame_0288.jpg
+
+Group 183 (2 frames):
+  - frame_0289.jpg
+  - frame_0290.jpg
+
+Group 184 (2 frames):
+  - frame_0293.jpg
+  - frame_0294.jpg
+
+Group 185 (2 frames):
+  - frame_0295.jpg
+  - frame_0296.jpg
+
+Group 186 (2 frames):
+  - frame_0299.jpg
+  - frame_0300.jpg
+
+Group 187 (2 frames):
+  - frame_0305.jpg
+  - frame_0306.jpg
+
+Group 188 (2 frames):
+  - frame_0307.jpg
+  - frame_0308.jpg
+
+Group 189 (2 frames):
+  - frame_0311.jpg
+  - frame_0312.jpg
+
+Group 190 (2 frames):
+  - frame_0317.jpg
+  - frame_0318.jpg
+
+Group 191 (2 frames):
+  - frame_0320.jpg
+  - frame_0321.jpg
+
+Group 192 (2 frames):
+  - frame_0323.jpg
+  - frame_0324.jpg
+
+Group 193 (2 frames):
+  - frame_0329.jpg
+  - frame_0330.jpg
+
+Group 194 (2 frames):
+  - frame_0331.jpg
+  - frame_0333.jpg
+
+Group 195 (2 frames):
+  - frame_0335.jpg
+  - frame_0336.jpg
+
+Group 196 (2 frames):
+  - frame_0341.jpg
+  - frame_0342.jpg
+
+Group 197 (2 frames):
+  - frame_0347.jpg
+  - frame_0348.jpg
+
+Group 198 (2 frames):
+  - frame_0349.jpg
+  - frame_0350.jpg
+
+Group 199 (2 frames):
+  - frame_0353.jpg
+  - frame_0354.jpg
+
+Group 200 (2 frames):
+  - frame_0359.jpg
+  - frame_0360.jpg
+
+Group 201 (2 frames):
+  - frame_0364.jpg
+  - frame_0365.jpg
+
+Group 202 (2 frames):
+  - frame_0367.jpg
+  - frame_0368.jpg
+
+Group 203 (2 frames):
+  - frame_0371.jpg
+  - frame_0372.jpg
+
+Group 204 (2 frames):
+  - frame_0373.jpg
+  - frame_0374.jpg
+
+Group 205 (2 frames):
+  - frame_0383.jpg
+  - frame_0384.jpg
+
+Group 206 (2 frames):
+  - frame_0385.jpg
+  - frame_0387.jpg
+
+Group 207 (2 frames):
+  - frame_0389.jpg
+  - frame_0390.jpg
+
+Group 208 (2 frames):
+  - frame_0391.jpg
+  - frame_0392.jpg
+
+Group 209 (2 frames):
+  - frame_0395.jpg
+  - frame_0396.jpg
+
+Group 210 (2 frames):
+  - frame_0401.jpg
+  - frame_0402.jpg
+
+Group 211 (2 frames):
+  - frame_0404.jpg
+  - frame_0405.jpg
+
+Group 212 (2 frames):
+  - frame_0409.jpg
+  - frame_0410.jpg
+
+Group 213 (2 frames):
+  - frame_0413.jpg
+  - frame_0414.jpg
+
+Group 214 (2 frames):
+  - frame_0425.jpg
+  - frame_0426.jpg
+
+Group 215 (2 frames):
+  - frame_0431.jpg
+  - frame_0432.jpg
+
+Group 216 (2 frames):
+  - frame_0433.jpg
+  - frame_0434.jpg
+
+Group 217 (2 frames):
+  - frame_0437.jpg
+  - frame_0438.jpg
+
+Group 218 (2 frames):
+  - frame_0451.jpg
+  - frame_0452.jpg
+
+Group 219 (2 frames):
+  - frame_0455.jpg
+  - frame_0456.jpg
+
+Group 220 (2 frames):
+  - frame_0461.jpg
+  - frame_0462.jpg
+
+Group 221 (2 frames):
+  - frame_0467.jpg
+  - frame_0468.jpg
+
+Group 222 (2 frames):
+  - frame_0485.jpg
+  - frame_0486.jpg
+
+Group 223 (2 frames):
+  - frame_0488.jpg
+  - frame_0489.jpg
+
+Group 224 (2 frames):
+  - frame_0490.jpg
+  - frame_0492.jpg
+
+Group 225 (2 frames):
+  - frame_0497.jpg
+  - frame_0498.jpg
+
+Group 226 (2 frames):
+  - frame_0509.jpg
+  - frame_0510.jpg
+
+Group 227 (2 frames):
+  - frame_0515.jpg
+  - frame_0516.jpg
+
+Group 228 (2 frames):
+  - frame_0527.jpg
+  - frame_0528.jpg
+
+Group 229 (2 frames):
+  - frame_0533.jpg
+  - frame_0534.jpg
+
+Group 230 (2 frames):
+  - frame_0539.jpg
+  - frame_0540.jpg
+
+Group 231 (2 frames):
+  - frame_0551.jpg
+  - frame_0552.jpg
+
+Group 232 (2 frames):
+  - frame_0557.jpg
+  - frame_0558.jpg
+
+Group 233 (2 frames):
+  - frame_0563.jpg
+  - frame_0564.jpg
+
+Group 234 (2 frames):
+  - frame_0569.jpg
+  - frame_0570.jpg
+
+Group 235 (2 frames):
+  - frame_0575.jpg
+  - frame_0576.jpg
+
+Group 236 (2 frames):
+  - frame_0581.jpg
+  - frame_0582.jpg
+
+Group 237 (2 frames):
+  - frame_0587.jpg
+  - frame_0588.jpg
+
+Group 238 (2 frames):
+  - frame_0589.jpg
+  - frame_0590.jpg
+
+Group 239 (2 frames):
+  - frame_0593.jpg
+  - frame_0594.jpg
+
+Group 240 (2 frames):
+  - frame_0601.jpg
+  - frame_0603.jpg
+
+Group 241 (2 frames):
+  - frame_0605.jpg
+  - frame_0606.jpg
+
+Group 242 (2 frames):
+  - frame_0608.jpg
+  - frame_0609.jpg
+
+Group 243 (2 frames):
+  - frame_0611.jpg
+  - frame_0612.jpg
+
+Group 244 (2 frames):
+  - frame_0617.jpg
+  - frame_0618.jpg
+
+Group 245 (2 frames):
+  - frame_0623.jpg
+  - frame_0624.jpg
+
+Group 246 (2 frames):
+  - frame_0625.jpg
+  - frame_0626.jpg
+
+Group 247 (2 frames):
+  - frame_0629.jpg
+  - frame_0630.jpg
+
+Group 248 (2 frames):
+  - frame_0635.jpg
+  - frame_0636.jpg
+
+Group 249 (2 frames):
+  - frame_0641.jpg
+  - frame_0642.jpg
+
+Group 250 (2 frames):
+  - frame_0647.jpg
+  - frame_0648.jpg
+
+Group 251 (2 frames):
+  - frame_0659.jpg
+  - frame_0660.jpg
+
+Group 252 (2 frames):
+  - frame_0671.jpg
+  - frame_0672.jpg
+
+Group 253 (2 frames):
+  - frame_0674.jpg
+  - frame_0675.jpg
+
+Group 254 (2 frames):
+  - frame_0677.jpg
+  - frame_0678.jpg
+
+Group 255 (2 frames):
+  - frame_0695.jpg
+  - frame_0696.jpg
+
+Group 256 (2 frames):
+  - frame_0701.jpg
+  - frame_0702.jpg
+
+Group 257 (2 frames):
+  - frame_0707.jpg
+  - frame_0708.jpg
+
+Group 258 (2 frames):
+  - frame_0709.jpg
+  - frame_0710.jpg
+
+Group 259 (2 frames):
+  - frame_0713.jpg
+  - frame_0714.jpg
+
+Group 260 (2 frames):
+  - frame_0715.jpg
+  - frame_0716.jpg
+
+Group 261 (2 frames):
+  - frame_0719.jpg
+  - frame_0720.jpg
+
+Group 262 (2 frames):
+  - frame_0722.jpg
+  - frame_0723.jpg
+
+Group 263 (2 frames):
+  - frame_0725.jpg
+  - frame_0726.jpg
+
+Group 264 (2 frames):
+  - frame_0727.jpg
+  - frame_0729.jpg
+
+Group 265 (2 frames):
+  - frame_0731.jpg
+  - frame_0732.jpg
+
+Group 266 (2 frames):
+  - frame_0737.jpg
+  - frame_0738.jpg
+
+Group 267 (2 frames):
+  - frame_0739.jpg
+  - frame_0740.jpg
+
+Group 268 (2 frames):
+  - frame_0743.jpg
+  - frame_0744.jpg
+
+Group 269 (2 frames):
+  - frame_0749.jpg
+  - frame_0750.jpg
+
+Group 270 (2 frames):
+  - frame_0755.jpg
+  - frame_0756.jpg
+
+Group 271 (2 frames):
+  - frame_0758.jpg
+  - frame_0759.jpg
+
+Group 272 (2 frames):
+  - frame_0767.jpg
+  - frame_0768.jpg
+
+Group 273 (2 frames):
+  - frame_0779.jpg
+  - frame_0780.jpg
+
+Group 274 (2 frames):
+  - frame_0782.jpg
+  - frame_0783.jpg
+
+Group 275 (2 frames):
+  - frame_0785.jpg
+  - frame_0786.jpg
+
+Group 276 (2 frames):
+  - frame_0787.jpg
+  - frame_0789.jpg
+
+Group 277 (2 frames):
+  - frame_0788.jpg
+  - frame_0790.jpg
+
+Group 278 (2 frames):
+  - frame_0793.jpg
+  - frame_0795.jpg
+
+Group 279 (2 frames):
+  - frame_0809.jpg
+  - frame_0810.jpg
+
+Group 280 (2 frames):
+  - frame_0815.jpg
+  - frame_0816.jpg
+
+Group 281 (2 frames):
+  - frame_0821.jpg
+  - frame_0822.jpg
+
+Group 282 (2 frames):
+  - frame_0823.jpg
+  - frame_0824.jpg
+
+Group 283 (2 frames):
+  - frame_0827.jpg
+  - frame_0828.jpg
+
+Group 284 (2 frames):
+  - frame_0833.jpg
+  - frame_0834.jpg
+
+Group 285 (2 frames):
+  - frame_0835.jpg
+  - frame_0837.jpg
+
+Group 286 (2 frames):
+  - frame_0839.jpg
+  - frame_0840.jpg
+
+Group 287 (2 frames):
+  - frame_0851.jpg
+  - frame_0852.jpg
+
+Group 288 (2 frames):
+  - frame_0857.jpg
+  - frame_0858.jpg
+
+Group 289 (2 frames):
+  - frame_0863.jpg
+  - frame_0864.jpg
+
+Group 290 (2 frames):
+  - frame_0869.jpg
+  - frame_0870.jpg
+
+Group 291 (2 frames):
+  - frame_0875.jpg
+  - frame_0876.jpg
+
+Group 292 (2 frames):
+  - frame_0881.jpg
+  - frame_0882.jpg
+
+Group 293 (2 frames):
+  - frame_0887.jpg
+  - frame_0888.jpg
+
+Group 294 (2 frames):
+  - frame_0890.jpg
+  - frame_0891.jpg
+
+Group 295 (2 frames):
+  - frame_0893.jpg
+  - frame_0894.jpg
+
+Group 296 (2 frames):
+  - frame_0899.jpg
+  - frame_0900.jpg
+
+Group 297 (2 frames):
+  - frame_0905.jpg
+  - frame_0906.jpg
+
+Group 298 (2 frames):
+  - frame_0911.jpg
+  - frame_0912.jpg
+
+Group 299 (2 frames):
+  - frame_0917.jpg
+  - frame_0918.jpg
+
+Group 300 (2 frames):
+  - frame_0923.jpg
+  - frame_0924.jpg
+
+Group 301 (2 frames):
+  - frame_0929.jpg
+  - frame_0930.jpg
+
+Group 302 (2 frames):
+  - frame_0931.jpg
+  - frame_0932.jpg
+
+Group 303 (2 frames):
+  - frame_0935.jpg
+  - frame_0936.jpg
+
+Group 304 (2 frames):
+  - frame_0941.jpg
+  - frame_0942.jpg
+
+Group 305 (2 frames):
+  - frame_0947.jpg
+  - frame_0948.jpg
+
+Group 306 (2 frames):
+  - frame_0959.jpg
+  - frame_0960.jpg
+
+Group 307 (2 frames):
+  - frame_0983.jpg
+  - frame_0984.jpg
+
+Group 308 (2 frames):
+  - frame_0989.jpg
+  - frame_0990.jpg
+
+Group 309 (2 frames):
+  - frame_0992.jpg
+  - frame_0993.jpg
+
+Group 310 (2 frames):
+  - frame_0995.jpg
+  - frame_0996.jpg
+
+Group 311 (2 frames):
+  - frame_1001.jpg
+  - frame_1002.jpg
+
+Group 312 (2 frames):
+  - frame_1007.jpg
+  - frame_1008.jpg
+
+Group 313 (2 frames):
+  - frame_1010.jpg
+  - frame_1011.jpg
+
+Group 314 (2 frames):
+  - frame_1019.jpg
+  - frame_1020.jpg
+
+Group 315 (2 frames):
+  - frame_1022.jpg
+  - frame_1023.jpg
+
+Group 316 (2 frames):
+  - frame_1025.jpg
+  - frame_1026.jpg
+
+Group 317 (2 frames):
+  - frame_1027.jpg
+  - frame_1029.jpg
+
+Group 318 (2 frames):
+  - frame_1031.jpg
+  - frame_1032.jpg
+
+Group 319 (2 frames):
+  - frame_1037.jpg
+  - frame_1038.jpg
+
+Group 320 (2 frames):
+  - frame_1043.jpg
+  - frame_1044.jpg
+
+Group 321 (2 frames):
+  - frame_1049.jpg
+  - frame_1050.jpg
+
+Group 322 (2 frames):
+  - frame_1055.jpg
+  - frame_1056.jpg
+
+Group 323 (2 frames):
+  - frame_1061.jpg
+  - frame_1062.jpg
+
+Group 324 (2 frames):
+  - frame_1067.jpg
+  - frame_1068.jpg
+
+Group 325 (2 frames):
+  - frame_1081.jpg
+  - frame_1082.jpg
+
+Group 326 (2 frames):
+  - frame_1091.jpg
+  - frame_1092.jpg
+
+Group 327 (2 frames):
+  - frame_1094.jpg
+  - frame_1095.jpg
+
+Group 328 (2 frames):
+  - frame_1097.jpg
+  - frame_1098.jpg
+
+Group 329 (2 frames):
+  - frame_1103.jpg
+  - frame_1104.jpg
+
+Group 330 (2 frames):
+  - frame_1109.jpg
+  - frame_1110.jpg
+
+Group 331 (2 frames):
+  - frame_1115.jpg
+  - frame_1116.jpg
+
+Group 332 (2 frames):
+  - frame_1117.jpg
+  - frame_1118.jpg
+
+Group 333 (2 frames):
+  - frame_1121.jpg
+  - frame_1122.jpg
+
+Group 334 (2 frames):
+  - frame_1127.jpg
+  - frame_1128.jpg
+
+Group 335 (2 frames):
+  - frame_1139.jpg
+  - frame_1140.jpg
+
+Group 336 (2 frames):
+  - frame_1145.jpg
+  - frame_1146.jpg
+
+Group 337 (2 frames):
+  - frame_1151.jpg
+  - frame_1152.jpg
+
+Group 338 (2 frames):
+  - frame_1157.jpg
+  - frame_1158.jpg
+
+Group 339 (2 frames):
+  - frame_1163.jpg
+  - frame_1164.jpg
+
+Group 340 (2 frames):
+  - frame_1169.jpg
+  - frame_1170.jpg
+
+Group 341 (2 frames):
+  - frame_1175.jpg
+  - frame_1176.jpg
+
+Group 342 (2 frames):
+  - frame_1181.jpg
+  - frame_1182.jpg
+
+Group 343 (2 frames):
+  - frame_1193.jpg
+  - frame_1194.jpg
+
+Group 344 (2 frames):
+  - frame_1199.jpg
+  - frame_1200.jpg
+
+Group 345 (2 frames):
+  - frame_1201.jpg
+  - frame_1202.jpg
+
+Group 346 (2 frames):
+  - frame_1205.jpg
+  - frame_1206.jpg
+
+Group 347 (2 frames):
+  - frame_1223.jpg
+  - frame_1224.jpg
+
+Group 348 (2 frames):
+  - frame_1229.jpg
+  - frame_1230.jpg
+
+Group 349 (2 frames):
+  - frame_1235.jpg
+  - frame_1236.jpg
+
+Group 350 (2 frames):
+  - frame_1241.jpg
+  - frame_1242.jpg
+
+Group 351 (2 frames):
+  - frame_1247.jpg
+  - frame_1248.jpg
+
+Group 352 (2 frames):
+  - frame_1253.jpg
+  - frame_1254.jpg
+
+Group 353 (2 frames):
+  - frame_1267.jpg
+  - frame_1268.jpg
+
+Group 354 (2 frames):
+  - frame_1278.jpg
+  - frame_1279.jpg
+
+Group 355 (2 frames):
+  - frame_1283.jpg
+  - frame_1284.jpg
+
+Group 356 (2 frames):
+  - frame_1285.jpg
+  - frame_1286.jpg
+
+Group 357 (2 frames):
+  - frame_1289.jpg
+  - frame_1290.jpg
+
+Group 358 (2 frames):
+  - frame_1295.jpg
+  - frame_1296.jpg
+
+Group 359 (2 frames):
+  - frame_1298.jpg
+  - frame_1299.jpg
+
+Group 360 (2 frames):
+  - frame_1303.jpg
+  - frame_1305.jpg
+
+Group 361 (2 frames):
+  - frame_1307.jpg
+  - frame_1308.jpg
+
+Group 362 (2 frames):
+  - frame_1310.jpg
+  - frame_1311.jpg
+
+Group 363 (2 frames):
+  - frame_1313.jpg
+  - frame_1314.jpg
+
+Group 364 (2 frames):
+  - frame_1315.jpg
+  - frame_1316.jpg
+
+Group 365 (2 frames):
+  - frame_1325.jpg
+  - frame_1326.jpg
+
+Group 366 (2 frames):
+  - frame_1327.jpg
+  - frame_1328.jpg
+
+Group 367 (2 frames):
+  - frame_1337.jpg
+  - frame_1338.jpg
+
+Group 368 (2 frames):
+  - frame_1343.jpg
+  - frame_1344.jpg
+
+Group 369 (2 frames):
+  - frame_1349.jpg
+  - frame_1350.jpg
+
+Group 370 (2 frames):
+  - frame_1355.jpg
+  - frame_1356.jpg
+
+Group 371 (2 frames):
+  - frame_1361.jpg
+  - frame_1362.jpg
+
+Group 372 (2 frames):
+  - frame_1367.jpg
+  - frame_1368.jpg
+
+Group 373 (2 frames):
+  - frame_1369.jpg
+  - frame_1370.jpg
+
+Group 374 (2 frames):
+  - frame_1379.jpg
+  - frame_1380.jpg
+
+Group 375 (2 frames):
+  - frame_1391.jpg
+  - frame_1392.jpg
+
+Group 376 (2 frames):
+  - frame_1393.jpg
+  - frame_1394.jpg
+
+Group 377 (2 frames):
+  - frame_1397.jpg
+  - frame_1398.jpg
+
+Group 378 (2 frames):
+  - frame_1403.jpg
+  - frame_1404.jpg
+
+Group 379 (2 frames):
+  - frame_1409.jpg
+  - frame_1410.jpg
+
+Group 380 (2 frames):
+  - frame_1421.jpg
+  - frame_1422.jpg
+
+Group 381 (2 frames):
+  - frame_1429.jpg
+  - frame_1432.jpg
+
+Group 382 (2 frames):
+  - frame_1452.jpg
+  - frame_1453.jpg
+
+Group 383 (2 frames):
+  - frame_1502.jpg
+  - frame_1503.jpg
+
