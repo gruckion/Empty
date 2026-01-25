@@ -1,0 +1,43 @@
+¢c 23 docs.google.com/document/d/1Uacc8V TyScCkm-i3nwr9cvybKotA9sxWFZDJFV-R5SCo/edit?pli=1&tab=t.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription +] & O @
+File Edit See Tools Help
+
+3. generate key
+ca 4. copyit
+literally takes 5 minutes max
+Document separators
+if you can't find the API section, just google ‘[your platform] API key” and there's usually a help doc
+WHY THIS CHANGES E...
+
+THE COMPLETE SETUP...
+‘STEP 3: CONNECT CLAUDE CODE TO YOUR PLATFORM (2 MINUTES)
+
+now go back to claude code
+
+‘STEP 1: GET CLAUDE ...
+
+STEP 2: GET YOUR E...
+start a new conversation
+STEP 3: CONNECT CL...
+‘type this:
+‘STEP 4: GIVE IT THE F...
+"i want you to connect to my instantly account. here's my AP! key: [paste your key]"
+WHAT HAPPENS NEXT ...
+claude code will confirm the connection
+BOUNCE RATES BY LI...
+then it'll say something like:
+OPEN RATES BY SUB...
+“connected successfully. i can now access your campaigns, leads, and performance data. what would you
+REPLY RATES BY OFF... like me to analyze?"
+
+BOOKING RATES BY ... that's it
+
+THE CONVERSATIONAL... you're done with setup
+
+THE PATTERN RECOGN... no coding required
+
+SUBJECT LINE PATTE... no technical knowledge needed
+
+EMAIL BODY STRUCT... just copy/paste an API key
+

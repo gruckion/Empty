@@ -1,0 +1,46 @@
+© > GC 23 docs.google.com/document/d/1Uacc8V TySeCkm -i3nwr9cvybKotAIsxWFZDJAV-R5Co/edit? pli= 18itab=t.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription * 2 G@& O G
+File Edit See Tools Heip
+
+}
+TASK: "REMOVE NON-OPENERS FROM A CAMPAIGN"
+
+Document separators
+HUMAN VA PROCESS:
+EMAIL BODY STRUCT...
+log into platform (30 seconds)
+TIMING OPTIMIZATIO... Navigate to campaign (30 seconds)
+filter for non-openers (1 minute)
+LIST QUALITY ANALY... . figure out what 7 days” means exactly (30 seconds)
+. export the list (1 minute)
+. Temove them from campaign (2 minutes)
+confirm it worked (1 minute)
+|. message you back (1 minute)
+
+THE EXECUTION SPEE....
+TASK: "REMOVE NON.
+TASK: "Al Ww ep
+
+AS (BD NEW LEA. time: ~7-8 mi
+TASK: "ANALYZE CA_
+
+THE Ai Si
+iE ACTUAL RESULTS CLAUDE ‘
+
+BEFORE CLAUDE CO.
+‘YOU: ‘remove ieads from campaign 5 who haven't opened in 7 days”
+
+AFTER CLAUDE COD...
+
+CLAUDE CODE: ‘removed 347 non-openers from campaign 5. reallocating to different angle test campaign.
+THE RO BREAKDOWN done"
+
+THE PERFORMANCE |. total time: 8 seconds
+
+THE STUFF IT CATCHE..
+
+EXAMPLE i THE TIME... TASK: “ADD NEW LEADS MATCHING SPECIFIC CRITERIA"
+
+EXAMPLE 2: THE LIST... HUMAN VA PROCESS:
+

@@ -1,0 +1,65 @@
+c 25 docs.google.com/document/d/1Uacc8VTyScCkm-i3nwrScvybKotA9sxWFZDJFV-RSCo/edit?pli=1&tab=t.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription * @™@& © @
+
+File Edit See Tools Help
+
+€
+
+Document separators
+
+How to Automate Your EN...
+
+THE BACKSTORY (HOW...
+
+THE “HOLY SHIT” MOM...
+
+WHY THIS CHANGES E...
+
+THE COMPLETE SETUP...
+
+STEP 1: GET CLAUDE ...
+
+STEP 2: GET YOUR E...
+
+STEP 3: CONNECT CL...
+
+STEP 4: GIVE IT THE F...
+
+WHAT HAPPENS NEXT ...
+
+BOUNCE RATES BY LL...
+
+OPEN RATES BY SUB...
+
+REPLY RATES BY OFF.
+
+BOOKING RATES BY _.
+
+THE CONVERSATIONAL...
+
+but claude code is a STRATEGIC ANALYST
+
+you tell it: “analyze all my campaigns”
+
+it comes back with:
+
+“campaign 3 has 23% open rate but only 0.8% reply rate. this suggests your subject line is working but your
+body copy isn't. comparing to campaign 7 which has 21% opens but 2.1% replies, irecommend testing
+campaign 7's body structure in campaign 3. also, 40% of campaign 3's audience is in a different timezone
+
+than your current send window, which may be suppressing engagement. recommend splitting the campaign
+by timezone and adjusting send times accordingly.”
+
+you see the difference?
+one gives you data
+
+the other gives you ACTIONABLE INTELLIGENCE
+
+THE COMPLETE SETUP BREAKDOWN
+alright let me walk you through exactly how to set this up
+step by step
+
+like i'm talking to my little brother who knows nothing about APIs or tech
+
+STEP 1: GET CLAUDE CODE (5 MINUTES)

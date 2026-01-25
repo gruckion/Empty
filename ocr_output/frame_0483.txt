@@ -1,0 +1,71 @@
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription +x Request editing access
+
+File Edit See Tools Help
+
+<€
+
+Document separators
+
+THE COMPLETE SETUP...
+
+‘STEP 1: GET CLAUDE...
+
+STEP 2: GET YOUR E...
+
+‘STEP 3: CONNECT CL...
+
+STEP 4: GIVE IT THE F...
+
+WHAT HAPPENS NEXT ...
+
+BOUNCE RATES BY LI...
+
+OPEN RATES BY SUB...
+
+REPLY RATES BY OFF...
+
+BOOKING RATES BY ...
+
+THE CONVERSATIONAL...
+
+THE PATTERN RECOGN...
+
+‘SUBJECT LINE PATTE...
+
+EMAIL BODY STRUCT...
+
+TIMING OPTIMIZATIO...
+
+‘STEP 3: CONNECT CLAUDE CODE TO YOUR PLATFORM (2 MINUTES)
+now go back to claude code
+
+start a new conversation
+
+type this:
+
+"i want you to connect to my instantly account. here's my AP! key: [paste your key]"
+claude code will confirm the connection
+
+then it'll say something like:
+
+“connected successfully. i can now access your campaigns, leads, and performance data. what would you
+like me to analyze?”
+
+that's it
+
+you're done with setup
+
+no coding required
+
+no technical knowledge needed
+
+just copy/paste an API key
+
+‘STEP 4: GIVE IT THE FIRST COMMAND (30 SECONDS)
+
+now tell it what to do
+
+here's exactly what i said:
+
+O-
+

@@ -1,0 +1,43 @@
+c 23 docs.google.com/document/d/1Uacc8V TyScCkm -i3nwrScvybKotA9sxWFZDJFV-R5SCo/edit?
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription +
+File Edit See Tools Help
+
+}| . log into smartlead
+
+. go to settings
+
+. find "API access" or "API keys”
+
+. generate new key
+
+|. Make sure you give it READ and WRITE permissions (important)
+WHY THIS CHANGES E... copy the key
+
+Document separators
+
+THE COMPLETE SETUP... FOR EMAILBISON:
+
+‘STEP 1: GET CLAUDE ... _ same p ae
+. settings + API
+. generate key
+STEP 3: CONNECT CL... . copy it
+
+‘STEP 2: GET YOUR E...
+
+STEP 4: GIVE IT THE F... literally takes 5 minutes max
+
+WHAT HAPPENS NEXT .. if you can't find the API section, just google “[your platform] AP! key" and there's usually a help doc
+
+BOUNCE RATES BY LI...
+OPEN RATES BY SUB... STEP 3: CONNECT CLAUDE CODE TO YOUR PLATFORM (2 MINUTES)
+REPLY RATES BY OFF... now go back to claude code
+BOOKING RATES BY . start a new conversation
+
+THE CONVERSATIONAL... type this:
+
+THE PATTERN RECOGN... "i want you to connect to my instantly account. here's my API key: [paste your key]"
+SUBJECT LINE PATTE... claude code will confirm the connection
+
+EMAIL BODY STRUCT... then it'll say something like:
+

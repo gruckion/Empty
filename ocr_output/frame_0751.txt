@@ -1,0 +1,46 @@
+© > G 23 docs.google.com/document/d/1Uacc8V TySeCkm -i3nwr9cvybKotAIsxWFZDJAV-R5Co/edit? pli= 18tab=.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription * = @& OG ( Request editing access )
+File Edit See Tools Help \<_—__ A
+€ TASK: “REMOVE NON-OPENERS FROM A CAMPAIGN"
+HUMAN VA PROCESS:
+
+Document separators log into platform (30 seconds)
+
+. Navigate to campaign (30 seconds)
+TIMING OPTIMIZATIO... filter for non-openers (1 minute)
+. figure out what “7 days” means exactly (30 seconds)
+|. export the list (1 minute)
+. remove them from campaign (2 minutes)
+. confirm it worked (1 minute)
+TASK: “REMOVE NON... |. Message you back (1 minute)
+
+LIST QUALITY ANALY...
+
+THE EXECUTION SPEE__
+
+TASK: "ADD NEW LEA... total time: ~7-8 minutes
+
+TASK: "ANALYZE CA..
+THE ACTUAL RESULTS CLAUDE CODE PROCESS:
+
+BEFORE CLAUDE CO... YOU: ‘remove leads from campaign 5 who haven't opened in 7 days”
+
+AFTER CLAUDE COD... (CLAUDE CODE: "removed 347 non-openers from campaign 5. reallocating to different angle test campaign.
+done.”
+
+THE ROI BREAKDOWN
+total time: 8 seconds
+THE PERFORMANCE |...
+
+THE STUFF IT CATCHE.
+
+TASK: "ADD NEW LEADS MATCHING SPECIFIC CRITERIA"
+EXAMPLE 1; THE TIME...
+
+EXAMPLE 2: THE LIST... HUMAN VA PROCESS:
+
+1. log into apollo/lead source (30 seconds)
+
+EXAMPLE 3: THE FOL... 2. read your criteria (1 minute)
+

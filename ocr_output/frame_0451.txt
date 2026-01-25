@@ -1,0 +1,48 @@
+23 docs.google.com/document/d/1UaccBVTyScCkm-i3nwrScvybKotA9sxWFZDJAV-RSCo/edit?pli=1&tab=t.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription + | @
+File Edit See Tools Help
+instantly
+€ smartiead
+emailbison
+
+Document separators literally any platform with API access
+
+~ here's how:
+
+WHY THIS CHANGES E...
+FOR INSTANTLY:
+
+THE COMPLETE SETUP...
+. log into your instantly account
+
+STEP 1: GET CLAUDE ... ._ click your profile icon (top right)
+|. go to “settings” or “account settings”
+STEP 2: GET YOUR E... . look for “API” or “integrations” or “developer”
+. |. Click "generate new API key”
+STEN: CONNEC EL... copy that key (itl look like a long random string)
+
+‘STEP 4: GIVE IT THE F... . Save it somewhere
+
+WHAT HAPPENS NEXT ... FOR SMARTLEAD:
+
+. log into smartlead
+. go to settings
+OPEN RATES BY SUB... . find "API access" or "API keys”
+. generate new key
+REPLY RATES BY OFF... |. make sure you give it READ and WRITE permissions (important)
+. copy the key
+
+BOUNCE RATES BY LL...
+
+BOOKING RATES BY
+FOR EMAILBISON:
+THE CONVERSATIONAL...
+. same process
+THE PATTERN RECOGN... estes A
+SUBJECT LINE PATTE... . generate key
+. copy it
+
+EMAIL BODY STRUCT...
+literally takes 5 minutes max
+

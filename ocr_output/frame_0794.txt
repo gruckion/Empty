@@ -1,0 +1,58 @@
+% docs.google.com/document/d/1Uacc8V TyScCkm -i3nwravybKotA9sxWFZDJAV-RSCo/edit?pli=1&tab=t.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription * i @ O @ ( Request editing access )
+\ /
+
+File Edit See Tools Help
+
+€
+
+Document separators
+
+LIST QUALITY ANALY.
+THE EXECUTION SPEE...
+TASK: "REMOVE NON...
+TASK: “ADD NEW LEA...
+TASK: "ANALYZE CA,
+THE ACTUAL RESULTS ..
+BEFORE CLAUDE CO...
+AFTER CLAUDE COD...
+THE ROI BREAKDOWN
+THE PERFORMANCE |...
+THE STUFF IT CATCHE...
+EXAMPLE 1: THE TIME...
+EXAMPLE 2: THE LIST...
+EXAMPLE 3: THE FOL...
+
+EXAMPLE 4: THE DAY...
+
+YOU: ‘add 1,000 new leads from apollo matching our ICF to campaign 2°
+
+CLAUDE CODE: ‘pulled 7,000 leads matching: 50-500 employees, B2B SaaS, Series A-C, NA headquarters,
+VP/Director marketing titles. added to campaign 2 queue. sends begin tomorrow 9am EST. done.”
+
+total time: 12 seconds
+
+TASK: “ANALYZE CAMPAIGN PERFORMANCE AND SUGGEST IMPROVEMENTS"
+HUMAN VA PROCESS:
+
+. log into platform (30 seconds)
+click through each campaign (5 minutes)
+. screenshot stats (3 minutes)
+paste into google sheets (2 minutes)
+try to make sense of data (10 minutes)
+write up basic summary (8 minutes)
+. send to you (1 minute)
+
+total time: ~29-30 minutes
+
+quality: basic summary with surface-level observations
+
+CLAUDE CODE PROCESS:
+YOU: ‘analyze all campaigns and tell me what to improve”
+
+(CLAUDE CODE: [provides detailed analysis with specific patterns, recommendations, projected impact, and
+action items]
+
+total time: 45 seconds
+

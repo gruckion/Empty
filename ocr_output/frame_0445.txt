@@ -1,0 +1,44 @@
+¢c 23 docs.google.com/document/d/1Uacc8V TyScCkm -i3nwr9cvybKotA9sxWFZDJFV-RSCo/edit?
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription +
+File Edit See Tools Help
+
+€ Recommendation Engine
+
+Document separators
+
+THE "HOLY SHIT’ MOM... ‘STEP 2: GET YOUR EMAIL PLATFORM API CREDENTIALS (5 MINUTES)
+WHY THIS CHANGES E... now you need to connect claude code to your cold email platform
+THE COMPLETE SETUP... i use instantly but this works for:
+
+STEP 1: GET CLAUDE ... instantly
+© smartlead
+STEP 2: GET YOUR E... * emailbison
+
+e literally any platform with API access
+‘STEP 3: CONNECT CL...
+
+here's how:
+STEP 4: GIVE IT THE F...
+
+FOR INSTANTLY:
+WHAT HAPPENS NEXT ...
+
+. log into your instantly account
+click your profile icon (top right)
+. go to “settings® or “account settings”
+. look for "API" or “integrations” or “developer”
+REPLY RATES BY OFF. . Click “generate new API key”
+copy that key (it'll look like a long random string)
+BOOKING RATES BY ... . Save it somewhere
+
+BOUNCE RATES BY LI...
+
+OPEN RATES BY SUB...
+
+THE CONVERSATIONAL... FOR SMARTLEAD:
+
+THE PATTERN RECOGN.... 1. log into smartiead
+2. goto settings
+SUBJECT LINE PATTE... 3. find "API access’ or “API keys”
+

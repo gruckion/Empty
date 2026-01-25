@@ -1,0 +1,51 @@
+Cc 23 docs.google.com/document/d/1Uacc8VTyScCkm-i3nwr9cvybKotA9sxWFZDJFV-RSCo/edit?pli=1&tab=t.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription  @™ @& © @
+
+File Edit See Tools Help
+
+&
+
+Document separators
+
+EXAMPLE 2: THE LIST...
+EXAMPLE 3: THE FOL...
+EXAMPLE 4: THE DAY...
+THE ADVANCED SHIT (...
+(CROSS-CAMPAIGN T...
+SEASONAL OPTIMIZA...
+COMPETITOR MOVE...
+LEAD SCORING AND ...
+THE MISTAKES IT PREV...
+MISTAKE PREVENTIO...
+MISTAKE PREVENTIO...
+MISTAKE PREVENTIO...
+THE REAL DIFFERENCE...
+THE COMPOUND EFFE...
+
+THE COST COMPARISO...
+
+YOU: ‘i want to test the same offer with 3 different angles. set it up.”
+CLAUDE CODE: ‘creating 3-way split test:
+campaign A: pain-first angle campaign B: case-study angle campaign C: pattern-interrupt angle
+
+parameters: - 500 leads each (matched demographics) - same send times - same follow-up sequence
+‘structure - 7-day test period
+
+will monitor: - open rates - reply rates - booking rates - time-to-reply
+winner will be scaled to full volume
+
+test begins tomorrow 9am EST”
+
+SEASONAL OPTIMIZATION
+(CLAUDE CODE: “analyzing historical performance patterns:
+
+noticed your reply rates drop 37% in november-december (holiday season) but increase 47% in
+january-february (new budget season)
+
+recommendation for next quarter: - reduce volume 40% during holidays (save money) - increase volume 60%
+in jan-feb (capitalize on high season) - shift messaging: nov-dec = educational content, jan-feb = aggressive
+booking
+
+this optimization could increase annual bookings by 20-25% while reducing annual costs by 10-15%"
+

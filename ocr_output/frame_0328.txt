@@ -1,0 +1,54 @@
+€¢ 7 CG 23 docs.google.com/document/d/1Uacc8VTyScCkm-i3nwr9cvybKotA9sxWFZDJfV-R5Co/edit? pli=18tab=t.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription + =] & © @
+
+File Edit See Tools Help
+
+<
+Document separators
+
+& Separator 1 4
+How to Automate Your EN...
+THE BACKSTORY (HOW...
+THE “HOLY SHIT" MOM...
+WHY THIS CHANGES E...
+THE COMPLETE SETUP...
+STEP 1: GET CLAUDE ...
+STEP 2: GET YOUR E...
+‘STEP 3: CONNECT CL...
+STEP 4: GIVE IT THE F...
+WHAT HAPPENS NEXT ...
+BOUNCE RATES BY LI...
+OPEN RATES BY SUB...
+REPLY RATES BY OFF...
+
+BOOKING RATES BY ...
+
+and honestly? they were fine
+
+not great, not terrible, just... fine
+
+they'd check campaigns when i asked them to
+
+they'd make basic changes
+
+they'd update lists when i sent them CSV files
+
+but there were constant problems:
+communication issues - half the time i had to explain things 3-4 times
+timezone delays - i'd ask for something at 9pm my time, wouldn't get it until next morning
+mistakes - wrong campaigns paused, wrong lists uploaded, copy errors
+limited thinking - they just followed instructions, never suggested improvements
+slow execution - everything took 20-30 minutes minimum
+
+and i just accepted this as “the cost of doing business”
+
+until 3 days ago
+
+THE "HOLY SHIT" MOMENT
+
+i was in claude code and randomly thought:
+“wait... this thing can write code... can it connect to APIs?”
+so i asked it:
+
+“can you connect to my instantly account and pull campaign data?"

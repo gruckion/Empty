@@ -1,0 +1,50 @@
+CG 28. docs.google.com/document/d/1Uacc8VTySeCkm -i3nwr9cvybKotA9sxWFZDJFV-R5Co/edit?pli=1&tab=t.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription * MQ © @
+File Edit See Tools Help
+
+now go back to claude code
+
+&
+start a new conversation
+
+Document separators
+type this:
+
+THE COMPLETE SETUP... ‘i want you to connect to my instantly account. here's my AP! key- [paste your key]"
+‘STEP 1: GET CLAUDE... claude code will confirm the connection
+STEP 2: GET YOURE... then it'll say something like:
+
+STEP 3: CONNECT CL... “connected successfully. i can now access your campaigns, leads, and performance data. what would you
+like me to analyze?”
+
+STEP 4: GIVE IT THE F...
+that's it
+
+WHAT HAPPENS NEXT ...
+
+you're done with setup
+
+BOUNCE RATES BY LI...
+no coding required
+
+OPEN RATES BY SUB...
+
+No technical knowledge needed
+REPLY RATES BY OFF...
+
+just copy/paste an API
+BOOKING RATES BY ... peteoeye key
+
+THE CONVERSATIONAL...
+
+STEP 4: GIVE IT THE FIRST COMMAND (30 SECONDS)
+
+THE PATTERN RECOGN...
+
+SUBJECT LINE PATTE... now tell it what to do
+
+EMAIL BODY STRUCT... here's exactly what i said:
+
+TIMING OPTIMIZATIO... “analyze all my active campaigns. identify what's performing well and what's not. give me specific actionable
+

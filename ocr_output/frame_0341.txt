@@ -1,0 +1,49 @@
+€¢ 7 CG 23 docs.google.com/document/d/1Uacc8VTyScCkm-i3nwr9cvybKotA9sxWFZDJfV-R5Co/edit? pli=18tab=t.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription + =] & © @
+
+File Edit See Tools Help
+
+<
+Document separators
+& Separator 1 t
+How to Automate Your EN...
+THE BACKSTORY (HOW...
+THE “HOLY SHIT" MOM...
+WHY THIS CHANGES E...
+THE COMPLETE SETUP...
+STEP 1: GET CLAUDE ...
+STEP 2: GET YOUR E...
+‘STEP 3: CONNECT CL...
+STEP 4: GIVE IT THE F...
+WHAT HAPPENS NEXT ...
+BOUNCE RATES BY LI...
+OPEN RATES BY SUB...
+REPLY RATES BY OFF...
+
+BOOKING RATES BY ...
+
+« slow execution - everything took 20-30 minutes minimum
+and i just accepted this as “the cost of doing business”
+
+until 3 days ago
+
+THE "HOLY SHIT" MOMENT
+
+i was in claude code and randomly thought:
+“wait... this thing can write code... can it connect to APIs?”
+so i asked it:
+"can you connect to my instantly account and pull campaign data?”
+and it was like:
+“yes, i just need your API credentials”
+i gave it the API key
+and within SECONDS it pulled:
+all campaign names
+send volumes
+open rates
+teply rates
+
+bounce rates
+booking rates
+
+then started analyzing patterns i didn't even ask it to look for

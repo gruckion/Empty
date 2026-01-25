@@ -1,0 +1,47 @@
+¢c 23 docs.google.com/document/d/1Uacc8V TyScCkm -i3nwr9cvybKotA9sxWFZDJFV-R5SCo/edit?
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription +
+File Edit See Tools Help
+
+€ . log into your instantly account
+. click your profile icon (top right)
+|. go to "settings" or “account settings”
+. look for "API" or “integrations” or “developer”
+7 }. click "generate new API key”
+EO IES ANCES . copy that key (it'll look like a long random string)
+. Save it somewhere
+
+Document separators
+
+THE COMPLETE SETUP...
+
+STEP 1: GET CLAUDE ... ROR SMARTEEAD:
+
+. log into smartiead
+go to settings
+STEP 3: CONNECT CL... . find "API access” or "API keys”
+. generate new key
+‘STEP 4: GIVE IT THE F... . Make sure you give it READ and WRITE permissions (important)
+. copy the key
+
+STEP 2: GET YOUR E...
+
+WHAT HAPPENS NEXT .
+FOR EMAILBISON:
+BOUNCE RATES BY LI...
+. Same process
+OPEN RATES BY SUB... . settings = API
+REPLY RATES BY OFF... i generate fey
+. copy it
+
+RSS literally takes 5 minutes max
+
+{E CONVERSATIONAL...
+A 7 if you cant find the API section, just google ‘[your platform] API key” and there's usually a help doc
+THE PATTERN RECOGN...
+
+SUBJECT LINE PATTE...
+STEP 3: CONNECT CLAUDE CODE TO YOUR PLATFORM (2 MINUTES)
+
+EMAIL BODY STRUCT...
+

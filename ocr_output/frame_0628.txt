@@ -1,0 +1,53 @@
+lo] 23 docs.google.com/decument/d/| Uacc8V TyScCkm -i3nwr9cvybKotAdsxWFZDIFV-R5Co/edit?pli=1&tab=1.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription * HA OB
+File Edit See Tools Help
+
+€
+
+Document separators SUBJECT LINE PATTERN ANALYSIS
+CLAUDE CODE: “analyzing 847 subject lines across 12 campaigns:
+OPEN RATES BY SUB...
+TOP PERFORMING PATTERNS:
+REPLY RATES BY OFF...
+« 46words with specific number: avg 34% open rate
+BOOKING RATES BY .. © question format mentioning pain point: avg 31% open rate
+‘© “quick question about [specific thing]": avg 29% open rate
+
+WORST PERFORMING PATTERNS:
+
+THE CONVERSATIONAL...
+
+THE PATTERN RECOGN...
+
+» 8+ words with multiple ideas: avg 18% open rate
+
+* generic “following up" messages: avg 76% open rate
+
+® anythingwith ‘partnership’ or “collaboration” avg 12% open rate
+
+SUBJECT LINE PATTE_
+
+EMAIL BODY STRUCT.
+
+TIMING OFTIMIZATIO.. SPECIFIC RECOMMENDATIONS: your audience responds toe SPECIFICITY and BREVITY
+
+ney QuALNVANAY.. test more subject lines like’ - "2 questions ‘about [their company’s problem" - “noticed [specific thing) - quick
+thought” -"{number] companies doing [specific outcome)”
+
+THE EXECUTION SPEE...
+avoid: - anything longer than 7 words - generic business jargon - vague value propositions”
+
+TASK: "REMOVE NON...
+
+TASK: "ADD NEW LEA...
+a human VA would NEVER spot these patterns
+
+TASK: "ANALYZE CA...
+because they'd have to:
+
+THE ACTUAL RESULTS ..
+1. manually review 847 subject lines
+
+BEFORE CLAUDE CO... 2. categorize them by pattern
+

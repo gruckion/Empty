@@ -1,0 +1,48 @@
+3 So 23 docs.google.com/document/d/1Uacc8VTyScCkm-i3nwrScvybKotA9sxWFZDJFV-RSCo/edit?
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription +x
+
+File Edit See Tools Help
+
+€
+
+Document separators
+
+THE BACKSTORY {HOW...
+THE “HOLY SHIT” MOM...
+WHY THIS CHANGES E....
+THE COMPLETE SETUP...
+STEP 1: GET CLAUDE...
+STEP 2: GET YOUR E...
+‘STEP 3: CONNECT CL...
+STEP 4: GIVE IT THE F...
+WHAT HAPPENS NEXT ...
+BOUNCE RATES BY Li...
+OPEN RATES BY SUB...
+REPLY RATES BY OFF...
+BOOKING RATES BY ..
+THE CONVERSATIONAL...
+
+THE PATTERN RECOGN...
+
+‘step by step
+
+like i'm tatking to my little brother who knows nothing about APIs or tech
+
+‘STEP 1: GET CLAUDE CODE (5 MINUTES)
+
+go to anthropic.com
+
+Click “get claude code’ or whatever the button says
+
+sign up for the $20/mo pro plan (not necessary but recommended)
+not the free version - you need the pro version for API connections
+download the app
+
+install it
+
+dpen it
+
+done
+
+literally easier than ordering postmates

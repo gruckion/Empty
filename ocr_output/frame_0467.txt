@@ -1,0 +1,42 @@
+c 23 docs.google.com/document/d/1Uacc8VTyScCkm-i3nwr9cvybKotA9sxWFZDJFV-R5Co/edit?pli=1&tab=t.0
+
+How to Automate Your ENTIRE Cold Outreach Flow with a $20/mo Claude Code Subscription * =] Q@ ©O @
+File Edit See Tools Help
+
+. find "API access” or “API keys”
+a |. generate new key
+. Make sure you give it READ and WRITE permissions (important)
+
+i ki
+Document separators copy the key
+
+= FOR EMAILBISON:
+WHY THIS CHANGES E...
+. Same process
+THE COMPLETE SETUP... . settings — API
+. generate key
+STEP 1: GET CLAUDE ... copy it
+
+‘STEP 2: GET YOUR E... literally takes 5 minutes max
+
+STEP 3: CONNECT CL... if you can't find the API section, just google [your platform] API key" and there's usually a help doc
+
+‘STEP 4: GIVE IT THE F...
+
+WHAT HAPPENS NEXT ...
+
+STEP 3: CONNECT CLAUDE CODE TO YOUR PLATFORM (2 MINUTES)
+
+BOUNCE RATEREULL. now go back to claude code
+
+OPEN RATES BY SUB... starte: conversation
+
+REPLY RATES BY OFF... type this:
+BOOKING RATES BY .. ‘iwant you to connect to my instantly account. here's my API key: [paste your key]"
+
+THE CONVERSATIONAL. claude code will confirm the connection
+
+THE PATTERN RECOGN.... then it'll say something like:
+SUBJECT LINE PATTE.. “connected successfully. i can now access your campaigns, leads, and performance data. what would you
+EMAIL BODY STRUCT... see meikaanetyzee
+
